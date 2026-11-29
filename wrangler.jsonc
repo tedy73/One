@@ -3,7 +3,7 @@
   "name": "expertpoint",
   "compatibility_date": "2026-11-29",
   "build": {
-    "command": ""
+    "command": "hugo --gc --minify"
   },
   "assets": {
     "directory": "./public"
