@@ -1,0 +1,8 @@
+public/
+resources/_gen/
+.hugo_build.lock
+
+expertpoint-blog/
+workspace/
+public/
+.hugo_build.lock

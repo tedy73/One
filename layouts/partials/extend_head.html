@@ -1,0 +1,91 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root,
+  body,
+  body.dark {
+    --primary: #12b7c8;
+  }
+
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  /* Gros titre de l'article et titres dans les cartes */
+  .post-title,
+  h1.post-title {
+    color: #12b7c8;
+  }
+
+  .post-entry:hover .entry-title,
+  .entry-title a:hover,
+  a,
+  .menu .active {
+    color: #12b7c8;
+  }
+
+  /* En-tête et logo SVG ExpertPoint (ratio 3:2) */
+  .header {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo img,
+  .logo svg {
+    height: 40px;
+    width: auto;
+    max-width: 140px;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* Cartes d'articles */
+  .post-entry {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .post-entry:hover {
+    border-color: #12b7c8;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(18, 183, 200, 0.12);
+  }
+
+  /* Typographie et lisibilité du corps d'article */
+  .post-content {
+    font-size: 1rem;
+    line-height: 1.78;
+  }
+
+  .post-content p {
+    margin-bottom: 1.15rem;
+  }
+
+  .post-content h2,
+  .post-content h3 {
+    color: #12b7c8;
+    border-left: 3px solid #12b7c8;
+    padding-left: 10px;
+    margin-top: 1.8rem;
+    margin-bottom: 0.85rem;
+  }
+
+  .post-content blockquote {
+    border-left: 3px solid #12b7c8;
+    background-color: rgba(18, 183, 200, 0.06);
+    padding: 0.75rem 1rem;
+    border-radius: 0 6px 6px 0;
+  }
+</style>

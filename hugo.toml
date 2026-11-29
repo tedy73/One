@@ -1,0 +1,51 @@
+baseURL = 'https://expertpoint-blog.pages.dev/'
+locale = 'fr-fr'
+defaultContentLanguage = 'fr'
+title = 'ExpertPoint — Veille & Analyses Métier'
+theme = 'PaperMod'
+
+[taxonomies]
+  pole = 'pole'
+  edition = 'issue_number'
+  tag = 'tags'
+
+[permalinks]
+  posts = '/articles/:slug/'
+
+[params.label]
+  text = ""
+  icon = "/images/ExpertPoint.svg"
+  iconHeight = 40
+
+[params]
+  defaultTheme = 'light'
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
+  DateFormat = '02/01/2006'
+
+  [params.homeInfoParams]
+    Title = 'Veille & Décryptages Terrain'
+    Content = 'Analyses pratiques pour les entreprises algériennes : Management & Leadership, QHSE & CND, Digitalisation & IT.'
+
+[menu]
+  [[menu.main]]
+    identifier = 'poles'
+    name = 'Pôles Métier'
+    url = '/pole/'
+    weight = 10
+
+  [[menu.main]]
+    identifier = 'editions'
+    name = 'Éditions (01–12)'
+    url = '/edition/'
+    weight = 20
+
+  [[menu.main]]
+    identifier = 'archives'
+    name = 'Archives'
+    url = '/archives/'
+    weight = 30
