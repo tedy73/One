@@ -30,9 +30,23 @@
     color: #12b7c8;
   }
 
-  /* En-tête et logo SVG ExpertPoint (ratio 3:2) */
+  /* En-tête, navigation et bouton thème (évite tout chevauchement sur mobile) */
   .header {
     border-bottom: 1px solid var(--border);
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
   }
 
   .logo a {
@@ -48,6 +62,61 @@
     max-width: 140px;
     object-fit: contain;
     display: block;
+  }
+
+  .logo-switches {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    margin-left: 8px;
+  }
+
+  #theme-toggle {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    margin: 0;
+    flex-shrink: 0;
+  }
+
+  #theme-toggle svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  @media (max-width: 768px) {
+    .logo img,
+    .logo svg {
+      height: 30px;
+      max-width: 110px;
+    }
+
+    #menu {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      font-size: 0.85rem;
+    }
+
+    .logo-switches {
+      margin-left: 4px;
+    }
+
+    #theme-toggle {
+      width: 30px;
+      height: 30px;
+    }
+
+    #theme-toggle svg {
+      width: 18px;
+      height: 18px;
+    }
   }
 
   /* Cartes d'articles */
@@ -89,3 +158,36 @@
     border-radius: 0 6px 6px 0;
   }
 </style>
+
+<script>
+  (function () {
+    const LIGHT_LOGO = "/images/ExpertPoint.svg";
+    const DARK_LOGO = "/images/ExpertPoint-dark.svg";
+
+    function syncLogoTheme() {
+      const isDark =
+        document.body.classList.contains("dark") ||
+        document.documentElement.classList.contains("dark");
+      const targetSrc = isDark ? DARK_LOGO : LIGHT_LOGO;
+
+      document.querySelectorAll(".logo img").forEach((img) => {
+        const currentSrc = img.getAttribute("src") || "";
+        if (!currentSrc.endsWith(targetSrc)) {
+          img.setAttribute("src", targetSrc);
+        }
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", syncLogoTheme);
+    window.addEventListener("load", syncLogoTheme);
+
+    document.addEventListener("click", (event) => {
+      if (event.target.closest("#theme-toggle")) {
+        setTimeout(syncLogoTheme, 15);
+      }
+    });
+
+    const observer = new MutationObserver(syncLogoTheme);
+    observer.observe(document.body, { attributes: true, attributeFilter: ["class"] });
+  })();
+</script>
