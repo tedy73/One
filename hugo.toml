@@ -4,9 +4,12 @@ defaultContentLanguage = 'fr'
 title = 'ExpertPoint — Veille & Analyses Métier'
 theme = 'PaperMod'
 
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
 [taxonomies]
   pole = 'pole'
-  edition = 'issue_number'
+  edition = 'edition'
   tag = 'tags'
 
 [permalinks]
