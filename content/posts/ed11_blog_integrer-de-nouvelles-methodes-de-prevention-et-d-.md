@@ -35,4 +35,3 @@ La modernisation technique est également cruciale dans la gestion QHSE. Les ent
 - Pour discuter des solutions expertes d’ExpertPoint qui peuvent vous aider à intégrer ces nouvelles méthodes, contactez-nous.
 - Consultez notre offre de services dédiée au QHSE et aux contrôles non destructifs pour en savoir plus sur les dernières tendances technologiques.
 
-{QHSEAlgérie, CNDIndustrie, InnovationSécurité, ExpertPoint}

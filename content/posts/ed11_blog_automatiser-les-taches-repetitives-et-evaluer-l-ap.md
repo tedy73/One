@@ -31,4 +31,3 @@ draft: false
 
 - **ExpertPoint** : Si vous souhaitez explorer davantage cette thématique ou discuter des opportunités d’intégration de l’IA dans votre entreprise, n’hésitez pas à contacter nos consultants spécialisés. Nous sommes là pour accompagner vos évolutions technologiques.
 
-{modernisation,automatisation,Digitalisation & IT,intelligence_artificielle,Algérie}

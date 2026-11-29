@@ -39,4 +39,3 @@ Pour plus d'aide sur comment conduire efficacement le changement avec transparen
 - Pour en savoir plus ou discuter des façons dont l'ExpertPoint peut vous aider à conduire efficacement le changement avec transparence face aux nouveaux outils, contactez-nous.
 - Consultez notre offre dédiée pour la modernisation et l’automatisation : ExpertPoint.
 
-{modernisation,transparence_changement,Management & Leadership}
