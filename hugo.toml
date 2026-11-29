@@ -21,6 +21,7 @@ theme = 'PaperMod'
   iconHeight = 40
 
 [params]
+  mainSections = ["posts"]
   defaultTheme = 'light'
   ShowReadingTime = true
   ShowBreadCrumbs = true

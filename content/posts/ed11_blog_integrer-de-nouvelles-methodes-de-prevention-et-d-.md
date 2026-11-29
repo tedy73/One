@@ -9,6 +9,11 @@ status: "draft"
 model_used: "qwen2.5:3b"
 title: "Intégrer de nouvelles méthodes de prévention et d’analyse des risques pour une gestion QHSE plus efficace"
 hashtags: "{QHSEAlgérie,CNDIndustrie,InnovationSécurité,ExpertPoint}"
+
+edition: "11"
+date: "2026-11-15T09:00:00+01:00"
+tags: ["QHSEAlgérie", "CNDIndustrie", "InnovationSécurité", "ExpertPoint"]
+draft: false
 ---
 
 - **Introduction** : Pour répondre aux défis croissants liés à la sécurité, l'hygiène du travail (QHSE) et les contrôles non destructifs (CND), il est essentiel d'intégrer de nouvelles méthodes innovantes. Ces dernières années ont vu une augmentation significative des risques dans divers secteurs industriels en Algérie.

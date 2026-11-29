@@ -9,6 +9,11 @@ status: "draft"
 model_used: "qwen2.5:3b"
 title: "Conduire le changement avec transparence face aux nouveaux outils : une approche efficace pour l'entreprise"
 hashtags: "{modernisation,transparence_changement,Management & Leadership}"
+
+edition: "11"
+date: "2026-11-15T09:00:00+01:00"
+tags: ["modernisation", "transparence_changement", "Management & Leadership"]
+draft: false
 ---
 
 - **Introduction**

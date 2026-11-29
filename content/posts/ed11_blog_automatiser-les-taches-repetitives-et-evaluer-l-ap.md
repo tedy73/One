@@ -9,6 +9,11 @@ status: "draft"
 model_used: "qwen2.5:3b"
 title: "Automatiser les tâches répétitives et évaluer l'apport de l’IA : Une approche terrain en Algérie"
 hashtags: "{modernisation,automatisation,Digitalisation & IT,intelligence_artificielle,Algérie}"
+
+edition: "11"
+date: "2026-11-15T09:00:00+01:00"
+tags: ["modernisation", "automatisation", "Digitalisation & IT", "intelligence_artificielle", "Algérie"]
+draft: false
 ---
 
 - **Introduction** : La modernisation des processus d’une entreprise passe par une automatisation progressive. Dans ce contexte, l’intégration efficace de la technologie d'intelligence artificielle (IA) est cruciale pour optimiser les tâches répétitives et augmenter la productivité.
