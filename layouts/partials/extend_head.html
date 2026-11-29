@@ -157,6 +157,45 @@
     padding: 0.75rem 1rem;
     border-radius: 0 6px 6px 0;
   }
+
+  /* Masquer le compteur en exposant sur les listes de termes */
+  .terms-tags sup {
+    display: none;
+  }
+
+  /* Liste des éditions sur /edition/ */
+  .edition-terms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+  }
+
+  .edition-terms li a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .edition-terms li a:hover {
+    border-color: #12b7c8;
+    transform: translateY(-1px);
+  }
+
+  .edition-label {
+    font-weight: 600;
+  }
+
+  .edition-count {
+    font-size: 0.85rem;
+    opacity: 0.8;
+  }
 </style>
 
 <script>
