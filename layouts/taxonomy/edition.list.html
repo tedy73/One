@@ -1,0 +1,67 @@
+{{- define "main" }}
+
+{{- $displayTitle := printf "Édition %s" .Title }}
+
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ $displayTitle }}</h1>
+  {{- if .Description }}
+  <div class="post-description">
+    {{ .Description | markdownify }}
+  </div>
+  {{- end }}
+</header>
+
+{{- $pages := .Pages }}
+{{- if .IsPaginator }}
+  {{- $pages = .Paginator.Pages }}
+{{- end }}
+
+{{- range $index, $page := $pages }}
+  {{- $class := "post-entry" }}
+  <article class="{{ $class }}">
+    {{- if $page.Title }}
+    <header class="entry-header">
+      <h2 class="entry-hint-parent">
+        {{- $page.Title }}
+      </h2>
+    </header>
+    {{- end }}
+    {{- if (ne ($page.Param "disableShare") true) }}
+    {{- end }}
+    {{- with $page.Summary }}
+    <div class="entry-content">
+      <p>{{ . | plainify | htmlUnescape }}</p>
+    </div>
+    {{- end }}
+    <footer class="entry-footer">
+      {{- partial "post_meta.html" $page }}
+    </footer>
+    <a class="entry-link" aria-label="post link to {{ $page.Title | plainify }}" href="{{ $page.Permalink }}"></a>
+  </article>
+{{- end }}
+
+{{- if gt .Paginator.TotalPages 1 }}
+<footer class="page-footer">
+  <nav class="pagination">
+    {{- if .Paginator.HasPrev }}
+    <a class="prev" href="{{ .Paginator.Prev.URL | absURL }}">
+      «&nbsp;{{ i18n "prev_page" | default "Prev" }}&nbsp;
+      {{- if (.Param "ShowPageNums") }}
+      {{- add 1 .Paginator.PageNumber }}/{{ .Paginator.TotalPages }}
+      {{- end }}
+    </a>
+    {{- end }}
+    {{- if .Paginator.HasNext }}
+    <a class="next" href="{{ .Paginator.Next.URL | absURL }}">
+      {{- i18n "next_page" | default "Next" }}&nbsp;
+      {{- if (.Param "ShowPageNums") }}
+      {{- add 1 .Paginator.PageNumber }}/{{ .Paginator.TotalPages }}
+      {{- end }}&nbsp;»
+    </a>
+    {{- end }}
+  </nav>
+</footer>
+{{- end }}
+
+{{- end }}

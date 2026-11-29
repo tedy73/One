@@ -159,8 +159,10 @@
   }
 
   /* Masquer le compteur en exposant sur les listes de termes */
-  .terms-tags sup {
-    display: none;
+  /* Masquer tout compteur en exposant ou suffixe numérique dans les listes de termes */
+  .terms-tags sup,
+  .terms-tags li sup {
+    display: none !important;
   }
 
   /* Liste des éditions sur /edition/ */
@@ -196,6 +198,8 @@
     font-size: 0.85rem;
     opacity: 0.8;
   }
+  
+  
 </style>
 
 <script>
