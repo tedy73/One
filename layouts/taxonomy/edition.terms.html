@@ -1,0 +1,39 @@
+{{- define "main" }}
+
+{{- if .Title }}
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{- if .Description }}
+  <div class="post-description">
+    {{ .Description | markdownify }}
+  </div>
+  {{- end }}
+</header>
+{{- end }}
+
+{{- $type := .Type }}
+{{- $items := slice }}
+
+{{- range $name, $value := .Data.Terms }}
+  {{- with site.GetPage (printf "/%s/%s" $type $name) }}
+    {{- $clean := replaceRE "^0+" "" $name }}
+    {{- $num := cond (eq $clean "") 0 (int $clean) }}
+    {{- $items = $items | append (dict "num" $num "name" $name "count" $value.Count "page" .) }}
+  {{- end }}
+{{- end }}
+
+<ul class="terms-tags edition-terms">
+  {{- range sort $items "num" "desc" }}
+    {{- $label := printf "Édition %s" .name }}
+    {{- $unit := cond (eq .count 1) "article" "articles" }}
+    <li>
+      <a href="{{ .page.Permalink }}" title="{{ $label }}">
+        <span class="edition-label">{{ $label }}</span>
+        <span class="edition-count">({{ .count }} {{ $unit }})</span>
+      </a>
+    </li>
+  {{- end }}
+</ul>
+
+{{- end }}
