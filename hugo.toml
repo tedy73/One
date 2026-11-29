@@ -1,4 +1,4 @@
-baseURL = 'https://expertpoint-blog.pages.dev/'
+baseURL = 'https://expertpoint.m-amine-tedjini.workers.dev/'
 locale = 'fr-fr'
 defaultContentLanguage = 'fr'
 title = 'ExpertPoint — Veille & Analyses Métier'
